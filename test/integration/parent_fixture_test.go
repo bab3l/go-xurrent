@@ -18,7 +18,7 @@ import (
 	"strings"
 	"testing"
 
-	openapiclient "github.com/xurrent/go-xurrent"
+	openapiclient "github.com/bab3l/go-xurrent"
 )
 
 func fixtureDiscoveryClient(t *testing.T) *openapiclient.APIClient {

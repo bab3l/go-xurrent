@@ -34,7 +34,7 @@ func (c *APIClient) GetCollectionJSON(ctx context.Context, path string, query ur
 	if err != nil {
 		return nil, resp, err
 	}
-	defer resp.Body.Close()
+	defer func() { _ = resp.Body.Close() }()
 	body, err := io.ReadAll(resp.Body)
 	if err != nil {
 		return nil, resp, err

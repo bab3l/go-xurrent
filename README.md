@@ -22,7 +22,7 @@ go get golang.org/x/net/context
 Put the package under your project folder and add the following in import:
 
 ```go
-import xurrent "github.com/xurrent/go-xurrent"
+import xurrent "github.com/bab3l/go-xurrent"
 ```
 
 To use a proxy, set the environment variable `HTTP_PROXY`:

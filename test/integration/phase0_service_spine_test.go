@@ -17,7 +17,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	openapiclient "github.com/xurrent/go-xurrent"
+	openapiclient "github.com/bab3l/go-xurrent"
 )
 
 const phase0PostServicesEnv = "XURRENT_PHASE0_POST_SERVICES"
