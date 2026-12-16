@@ -26,7 +26,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	openapiclient "github.com/xurrent/go-xurrent"
+	openapiclient "github.com/bab3l/go-xurrent"
 )
 
 func firstOrganizationID(t *testing.T, ctx context.Context, client *openapiclient.APIClient) (int32, bool) {

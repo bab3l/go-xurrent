@@ -6,7 +6,7 @@ import (
 	"context"
 	"testing"
 
-	openapiclient "github.com/xurrent/go-xurrent"
+	openapiclient "github.com/bab3l/go-xurrent"
 )
 
 // firstEnabledOrganizationID returns an organization id from GET /v1/organizations?state=enabled

@@ -6,14 +6,16 @@ run:
   tests: true
   build-tags:
     - integration
-  skip-files:
-    - "^api_.*\\.go$"
-    - "^model_.*\\.go$"
-    - "^(client|configuration|response|utils)\\.go$"
-    - "^test/api_.*_test\\.go$"
 
 linters:
   default: standard
+  # Generated client/model files (golangci-lint v2 replacement for run.skip-files).
+  exclusions:
+    paths:
+      - "^api_.*\\.go$"
+      - "^model_.*\\.go$"
+      - "^(client|configuration|response|utils)\\.go$"
+      - "^test/api_.*_test\\.go$"
 
 issues:
   max-issues-per-linter: 50

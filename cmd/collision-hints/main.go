@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/xurrent/go-xurrent/pkg/collisionhints"
+	"github.com/bab3l/go-xurrent/pkg/collisionhints"
 )
 
 func main() {

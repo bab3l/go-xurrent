@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	openapiclient "github.com/xurrent/go-xurrent"
+	openapiclient "github.com/bab3l/go-xurrent"
 )
 
 // parentFixtureEnvPath returns the path to parent_fixture.env (cwd may be repo root or test/integration).

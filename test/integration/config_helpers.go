@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	openapiclient "github.com/xurrent/go-xurrent"
+	openapiclient "github.com/bab3l/go-xurrent"
 )
 
 // XURRENT_STRUCTURE_LOG_FILE sets the path to an NDJSON log of redacted request metadata and JSON
